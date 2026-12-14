@@ -1,4 +1,6 @@
-from calc import add
+from calc import add, multiply
 
 assert add(2, 3) == 5, "Ошибка сложения"
-print("Тест пройден успешно!")
+assert multiply(2, 3) == 6, "Ошибка умножения"
+print("Все тесты пройдены успешно!")
+
